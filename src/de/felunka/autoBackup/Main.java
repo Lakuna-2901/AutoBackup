@@ -127,6 +127,7 @@ public class Main extends JavaPlugin {
 				System.out.println("[AutoBackup] config not found! creating...");
 				this.interval = 6000;
 				this.auto = false;
+				this.lastsaves = 12; // keep in-memory default in sync with the conf.json just written
 			}
 		} else {
 			System.out.println("[AutoBackup] config not found! creating...");
@@ -140,6 +141,7 @@ public class Main extends JavaPlugin {
 			}
 			this.interval = 6000;
 			this.auto = false;
+				this.lastsaves = 12; // keep in-memory default in sync with the conf.json just written
 		}
 	}
 	

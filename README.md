@@ -17,3 +17,11 @@ lastsaves: int (How many backups should be kept. If higher, the oldest one will 
 The Plugin is in English by default, but I created an example “lang.json” in German. You can change it to any language you like. The file can be found in the GitHub.
 
 If you have any wishes, please let me know!
+
+### Note (lakuna port)
+
+The backup work (saving worlds, zipping them, and a roughly 10 second sleep) runs on the
+server's main thread, as in the original design. While a manual /backup runs, Paper's
+watchdog may report the server as unresponsive for about 10 seconds. This is expected
+behavior of the original design, not a crash. For large worlds, run /backup while no
+players are online.
